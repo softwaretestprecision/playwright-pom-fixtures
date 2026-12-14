@@ -35,12 +35,12 @@ npx playwright show-report
 2. Tests import `test` from `../fixtures`, never from `@playwright/test` directly.
 3. No test depends on another test. Each one logs in through the `loggedIn` fixture.
 
-Next steps (auth reuse, env config, API helpers, CI) are covered in videos 6–8. The complete Pro framework is at https://swtestprecision.gumroad.com
+Next steps (auth reuse, env config, API helpers, CI) are covered in videos 6–8. The complete Pro framework is at https://softwaretestprecision.com/templates
 
 ---
 
 ## Software Test Precision
 - 📺 YouTube: https://www.youtube.com/@softwaretestprecision
-- 🧰 Templates & starter frameworks: https://swtestprecision.gumroad.com
+- 🧰 Templates & starter frameworks: https://softwaretestprecision.com/templates
 
 License: MIT (see `LICENSE`).
